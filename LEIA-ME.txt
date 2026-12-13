@@ -1,0 +1,2 @@
+LICITAPRO PWA
+Publique todos os arquivos na raiz de um repositório GitHub Pages. Settings > Pages > Deploy from a branch > main / root. Abra o endereço HTTPS no Chrome, aguarde Offline preparado e use Instalar LicitaPro ou Adicionar à tela inicial. Teste em modo avião. Antes de migrar, exporte o backup JSON do HTML antigo e importe no novo endereço. Dados locais não migram automaticamente. Não envie backups ao GitHub. A hospedagem contém apenas o código público.
