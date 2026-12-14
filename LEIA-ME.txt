@@ -1,3 +1,2 @@
-LicitaPro Business Pro
-Faça backup antes de atualizar. Envie os arquivos extraídos à raiz do repositório existente. Não apague os dados do navegador.
-Inclui paginação PNCP, radar manual, análise de margem, garantias, concorrentes, checklist e painel atualizado. PDF por texto e Excel por CSV. Testes reais Android e PNCP pendentes.
+LicitaPro Business Pro — Central de vencimentos
+Envie todos os arquivos na raiz do GitHub. Faça backup antes. Alertas locais; importe ICS no calendário para lembretes externos. Remova eventos antigos ao renovar.
