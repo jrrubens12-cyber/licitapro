@@ -1,1 +1,3 @@
-LicitaPro 4.1 — Faça backup antes de publicar. Envie os arquivos extraídos para o mesmo repositório. Aguarde GitHub Actions verde, feche e reabra o aplicativo. Consulta PNCP depende de internet e disponibilidade da API. Não limpe os dados do navegador.
+LicitaPro Business Pro
+Faça backup antes de atualizar. Envie os arquivos extraídos à raiz do repositório existente. Não apague os dados do navegador.
+Inclui paginação PNCP, radar manual, análise de margem, garantias, concorrentes, checklist e painel atualizado. PDF por texto e Excel por CSV. Testes reais Android e PNCP pendentes.
