@@ -1,1 +1,3 @@
-Build 61: créditos de autoria, rodapé e seção Sobre o aplicativo. Faça backup antes de atualizar.
+Build 63: páginas públicas de privacidade e termos. Publique todos os arquivos na raiz do repositório. Revise o contato público e os textos antes de publicar. Cloud Sync permanece igual à build 62.
+https://jrrubens12-cyber.github.io/licitapro/privacidade.html
+https://jrrubens12-cyber.github.io/licitapro/termos.html
