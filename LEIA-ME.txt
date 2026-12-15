@@ -1,4 +1,1 @@
-LicitaPro Business Pro — Central de vencimentos
-Envie todos os arquivos na raiz do GitHub. Faça backup antes. Alertas locais; importe ICS no calendário para lembretes externos. Remova eventos antigos ao renovar.
-
-Atualizador 52: aguarda ativação do Service Worker e recarrega automaticamente. Primeira migração pode exigir fechar todas as janelas antigas. Não limpe dados.
+Build 55: consulta CNPJ via BrasilAPI; emissão assistida; localização manual alternativa. Faça backup antes de atualizar.
