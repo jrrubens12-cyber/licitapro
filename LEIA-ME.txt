@@ -1,1 +1,1 @@
-Build 55: consulta CNPJ via BrasilAPI; emissão assistida; localização manual alternativa. Faça backup antes de atualizar.
+Build 61: créditos de autoria, rodapé e seção Sobre o aplicativo. Faça backup antes de atualizar.
