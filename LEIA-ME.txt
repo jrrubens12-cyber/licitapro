@@ -1,1 +1,1 @@
-Build 65: escolha inicial Google ou offline. A conta vinculada é lembrada, mas tokens não são persistidos. Reconexão com um toque quando exigida. Não há troca automática de proprietário dos dados. Publique todos os arquivos. Teste no Android antes de usar dados importantes.
+Build 66: perfis locais separados por conta e offline. Dados antigos preservados e migrados ao perfil vinculado anteriormente. Troca em Configurações; reconecte após trocar. Sem mesclagem automática entre dispositivos. Exporte backup antes de atualizar. Teste com dados fictícios.
