@@ -1,1 +1,1 @@
-Build 64 beta. Backup automático opcional com app aberto e autorização válida. PDFs fiscais podem ser arquivados individualmente após verificação SHA-256. Restauração manual, sem mesclagem. Teste com documentos fictícios antes de usar dados reais.
+Build 65: escolha inicial Google ou offline. A conta vinculada é lembrada, mas tokens não são persistidos. Reconexão com um toque quando exigida. Não há troca automática de proprietário dos dados. Publique todos os arquivos. Teste no Android antes de usar dados importantes.
